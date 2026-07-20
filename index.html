@@ -1,0 +1,671 @@
+<title>Política de Privacidade — BT Ligas</title>
+<style>
+  :root {
+    --bg: #faf6f0;
+    --surface: #ffffff;
+    --surface-2: #f2ece1;
+    --ink: #1b2a2e;
+    --ink-muted: #55666a;
+    --ink-faint: #8a9a97;
+    --accent: #0f766e;
+    --accent-ink: #ffffff;
+    --accent-soft: #e4f2ef;
+    --border: #e4ddd1;
+    --warn: #b45309;
+    --warn-soft: #fbf0dd;
+    --shadow: 0 1px 2px rgba(27, 42, 46, 0.04), 0 8px 24px rgba(27, 42, 46, 0.06);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #0f1615;
+    --surface: #16201f;
+    --surface-2: #1c2725;
+    --ink: #ecede9;
+    --ink-muted: #9fb0ad;
+    --ink-faint: #6b7c79;
+    --accent: #2dd4bf;
+    --accent-ink: #06211d;
+    --accent-soft: rgba(45, 212, 191, 0.12);
+    --border: #283432;
+    --warn: #f0b458;
+    --warn-soft: rgba(240, 180, 88, 0.1);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 12px 32px rgba(0, 0, 0, 0.35);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f1615;
+      --surface: #16201f;
+      --surface-2: #1c2725;
+      --ink: #ecede9;
+      --ink-muted: #9fb0ad;
+      --ink-faint: #6b7c79;
+      --accent: #2dd4bf;
+      --accent-ink: #06211d;
+      --accent-soft: rgba(45, 212, 191, 0.12);
+      --border: #283432;
+      --warn: #f0b458;
+      --warn-soft: rgba(240, 180, 88, 0.1);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .heading-face {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  .mono {
+    font-family: ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", Menlo, Consolas, monospace;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  header.masthead {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 40px;
+  }
+
+  .wordmark {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    flex-shrink: 0;
+  }
+
+  .masthead-text .app-name {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+  }
+
+  .masthead-text .app-tag {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    margin-top: 1px;
+  }
+
+  h1 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-weight: 700;
+    font-size: clamp(28px, 5vw, 38px);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    margin: 0 0 10px;
+    text-wrap: balance;
+  }
+
+  .doc-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    font-size: 13px;
+    color: var(--ink-muted);
+    margin-bottom: 36px;
+  }
+
+  .doc-meta span.label {
+    color: var(--ink-faint);
+  }
+
+  .summary-box {
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 40px;
+  }
+
+  .summary-box h2 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin: 0 0 14px;
+    font-weight: 700;
+  }
+
+  .summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 24px;
+  }
+
+  @media (max-width: 540px) {
+    .summary-grid { grid-template-columns: 1fr; }
+  }
+
+  .summary-item dt {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 3px;
+  }
+
+  .summary-item dd {
+    margin: 0;
+    font-size: 14px;
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+
+  nav.toc {
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
+    margin-bottom: 48px;
+  }
+
+  nav.toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    columns: 2;
+    column-gap: 24px;
+  }
+
+  @media (max-width: 540px) {
+    nav.toc ol { columns: 1; }
+  }
+
+  nav.toc li {
+    font-size: 14px;
+    margin-bottom: 8px;
+    break-inside: avoid;
+  }
+
+  nav.toc a {
+    text-decoration: none;
+    color: var(--ink-muted);
+  }
+  nav.toc a:hover { color: var(--accent); }
+
+  nav.toc .num {
+    font-family: ui-monospace, "SF Mono", monospace;
+    font-size: 12px;
+    color: var(--ink-faint);
+    margin-right: 8px;
+  }
+
+  section {
+    margin-bottom: 40px;
+    scroll-margin-top: 24px;
+  }
+
+  section h2 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.005em;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin: 0 0 14px;
+    text-wrap: balance;
+  }
+
+  section h2 .num {
+    font-family: ui-monospace, "SF Mono", monospace;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--accent);
+  }
+
+  section p { margin: 0 0 14px; font-size: 16px; }
+  section ul, section ol.plain { margin: 0 0 14px; padding-left: 22px; }
+  section li { margin-bottom: 8px; font-size: 16px; }
+  section p:last-child, section ul:last-child { margin-bottom: 0; }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+
+  .data-table-wrap { overflow-x: auto; margin-bottom: 14px; }
+
+  .data-table th {
+    text-align: left;
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-faint);
+    font-weight: 600;
+    padding: 0 12px 8px 0;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+
+  .data-table td {
+    padding: 11px 12px 11px 0;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    color: var(--ink);
+  }
+
+  .data-table tr:last-child td { border-bottom: none; }
+
+  .data-table td.muted { color: var(--ink-muted); }
+
+  .callout {
+    border-radius: 12px;
+    padding: 16px 18px;
+    font-size: 14.5px;
+    margin: 18px 0;
+    border: 1px solid var(--border);
+  }
+
+  .callout.warn {
+    background: var(--warn-soft);
+    border-color: color-mix(in srgb, var(--warn) 30%, var(--border));
+  }
+
+  .callout .callout-title {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-weight: 700;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--warn);
+    margin-bottom: 6px;
+  }
+
+  .callout p { margin: 0; font-size: 14.5px; color: var(--ink); }
+
+  .pill {
+    display: inline-block;
+    font-family: ui-monospace, "SF Mono", monospace;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--ink-muted);
+    border: 1px solid var(--border);
+  }
+
+  .contact-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px;
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .contact-card .contact-label {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-faint);
+    margin-bottom: 4px;
+  }
+
+  .contact-card .contact-email {
+    font-family: ui-monospace, "SF Mono", monospace;
+    font-size: 16px;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+</style>
+
+<div class="page">
+
+  <header class="masthead">
+    <div class="wordmark">PB</div>
+    <div class="masthead-text">
+      <div class="app-name">PLAYBEACH</div>
+      <div class="app-tag">Ligas de beach tennis</div>
+    </div>
+  </header>
+
+  <h1>Política de Privacidade</h1>
+  <div class="doc-meta">
+    <span><span class="label mono">vigente desde</span> 16 de julho de 2026</span>
+    <span><span class="label mono">controlador</span> Gean Santana (organizador responsável pelo app)</span>
+    <span><span class="label mono">idioma original</span> Português (Brasil)</span>
+  </div>
+
+  <div class="summary-box">
+    <h2>Resumo rápido</h2>
+    <div class="summary-grid">
+      <div class="summary-item">
+        <dt>O que coletamos</dt>
+        <dd>Nome, e-mail, e opcionalmente foto, telefone, data de nascimento e mão dominante — além dos jogos, placares e presenças que você registra ao usar o app.</dd>
+      </div>
+      <div class="summary-item">
+        <dt>Por que coletamos</dt>
+        <dd>Pra organizar as ligas, calcular classificação e ranking, avisar sobre rodadas, e futuramente gerar estatísticas de desempenho.</dd>
+      </div>
+      <div class="summary-item">
+        <dt>O que é público</dt>
+        <dd>Nome, resultados de partidas e classificação ficam visíveis a qualquer pessoa na tela de consulta pública — mesmo sem login.</dd>
+      </div>
+      <div class="summary-item">
+        <dt>O que nunca é público</dt>
+        <dd>Telefone, data de nascimento e mão dominante — só você enxerga esses dados na sua própria conta.</dd>
+      </div>
+      <div class="summary-item">
+        <dt>Com quem compartilhamos</dt>
+        <dd>Supabase (banco de dados), Google (se você entrar com Google) e Expo/Firebase (notificações). Nunca vendemos dados.</dd>
+      </div>
+      <div class="summary-item">
+        <dt>Seus direitos</dt>
+        <dd>Acessar, corrigir, exportar ou apagar seus dados a qualquer momento — veja a seção 8.</dd>
+      </div>
+    </div>
+  </div>
+
+  <nav class="toc" aria-label="Sumário">
+    <ol>
+      <li><span class="num">01</span><a href="#quem-somos">Quem somos</a></li>
+      <li><span class="num">02</span><a href="#dados-que-coletamos">Dados que coletamos</a></li>
+      <li><span class="num">03</span><a href="#como-coletamos">Como os dados chegam até nós</a></li>
+      <li><span class="num">04</span><a href="#para-que-usamos">Para que usamos seus dados</a></li>
+      <li><span class="num">05</span><a href="#visibilidade">O que é público e o que não é</a></li>
+      <li><span class="num">06</span><a href="#compartilhamento">Com quem compartilhamos</a></li>
+      <li><span class="num">07</span><a href="#retencao">Por quanto tempo guardamos</a></li>
+      <li><span class="num">08</span><a href="#seus-direitos">Seus direitos e como exercê-los</a></li>
+      <li><span class="num">09</span><a href="#seguranca">Segurança</a></li>
+      <li><span class="num">10</span><a href="#criancas">Crianças e adolescentes</a></li>
+      <li><span class="num">11</span><a href="#mudancas">Mudanças nesta política</a></li>
+      <li><span class="num">12</span><a href="#contato">Contato</a></li>
+    </ol>
+  </nav>
+
+  <section id="quem-somos">
+    <h2><span class="num">01</span> Quem somos</h2>
+    <p>
+      O BT Ligas é um aplicativo pra organizar ligas recreativas de beach tennis — grupos, rodadas, duplas,
+      placares e ranking de temporada. Ele é operado de forma independente, sem vínculo com nenhuma arena,
+      federação ou empresa de terceiros: cada liga é criada e administrada por um organizador, dentro do próprio
+      aplicativo.
+    </p>
+    <p>
+      Pra fins desta política, o <strong>controlador dos dados</strong> — quem decide como e por que os dados
+      são tratados — é Gean Santana, responsável técnico pelo BT Ligas. O contato está na seção 12.
+    </p>
+  </section>
+
+  <section id="dados-que-coletamos">
+    <h2><span class="num">02</span> Dados que coletamos</h2>
+    <p>Coletamos só o que o app precisa pra funcionar. Nada de rastreamento de terceiros, anúncios ou venda de dados.</p>
+
+    <div class="data-table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Dado</th>
+            <th>Obrigatório?</th>
+            <th>De onde vem</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Nome</td>
+            <td><span class="pill">obrigatório</span></td>
+            <td class="muted">Preenchido no cadastro</td>
+          </tr>
+          <tr>
+            <td>E-mail e senha</td>
+            <td><span class="pill">obrigatório</span></td>
+            <td class="muted">Cadastro por e-mail, com hash seguro — nunca vemos sua senha em texto puro</td>
+          </tr>
+          <tr>
+            <td>Nome, e-mail e foto do Google</td>
+            <td><span class="pill">se aplicável</span></td>
+            <td class="muted">Só se você optar por entrar com Google em vez de e-mail/senha</td>
+          </tr>
+          <tr>
+            <td>Foto de perfil</td>
+            <td><span class="pill">opcional</span></td>
+            <td class="muted">Enviada por você, ou importada automaticamente do Google no primeiro login</td>
+          </tr>
+          <tr>
+            <td>Telefone</td>
+            <td><span class="pill">opcional</span></td>
+            <td class="muted">Preenchido por você na aba Perfil</td>
+          </tr>
+          <tr>
+            <td>Data de nascimento</td>
+            <td><span class="pill">opcional</span></td>
+            <td class="muted">Preenchida por você na aba Perfil</td>
+          </tr>
+          <tr>
+            <td>Mão dominante (destro/canhoto)</td>
+            <td><span class="pill">opcional</span></td>
+            <td class="muted">Preenchida por você na aba Perfil</td>
+          </tr>
+          <tr>
+            <td>Check-ins, duplas, grupos, placares, classificação, ranking</td>
+            <td><span class="pill">gerado pelo uso</span></td>
+            <td class="muted">Criado conforme você joga rodadas dentro de uma liga</td>
+          </tr>
+          <tr>
+            <td>Token de notificação do aparelho</td>
+            <td><span class="pill">opcional</span></td>
+            <td class="muted">Gerado automaticamente se você permitir notificações push</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <div class="callout-title">Sobre telefone, nascimento e mão dominante</div>
+      <p>
+        Esses três campos existem hoje só pra você preencher se quiser — não bloqueiam nenhuma função do app.
+        A ideia é usá-los, no futuro, pra gerar estatísticas agregadas de desempenho (por exemplo, por faixa
+        etária) pros organizadores acompanharem a liga. Enquanto essa funcionalidade não existe, esses dados
+        ficam guardados e visíveis só pra você.
+      </p>
+    </div>
+  </section>
+
+  <section id="como-coletamos">
+    <h2><span class="num">03</span> Como os dados chegam até nós</h2>
+    <ul>
+      <li>Diretamente de você, ao criar conta, editar seu perfil, fazer check-in numa rodada ou o organizador lançar um placar.</li>
+      <li>Do Google, quando você escolhe "Continuar com Google" pra entrar — recebemos nome, e-mail e foto, conforme autorizado por você na tela de permissão do próprio Google.</li>
+      <li>Do seu aparelho, um token de notificação, só se você permitir notificações push.</li>
+    </ul>
+  </section>
+
+  <section id="para-que-usamos">
+    <h2><span class="num">04</span> Para que usamos seus dados</h2>
+    <ul>
+      <li>Criar e autenticar sua conta.</li>
+      <li>Organizar ligas, rodadas, grupos, duplas e a fase eliminatória.</li>
+      <li>Calcular classificação de grupo, chaveamento e ranking da temporada.</li>
+      <li>Avisar sobre chamada semanal, aprovação de entrada numa liga, ou promoção da fila de espera.</li>
+      <li>Permitir que o organizador da sua liga entre em contato, quando você fornece telefone.</li>
+      <li>No futuro, gerar métricas agregadas (por exemplo, por faixa etária ou mão dominante) pra relatórios de desempenho da liga.</li>
+    </ul>
+  </section>
+
+  <section id="visibilidade">
+    <h2><span class="num">05</span> O que é público e o que não é</h2>
+    <p>
+      O BT Ligas tem uma <strong>tela de consulta pública</strong>, acessível sem login, pra qualquer pessoa
+      acompanhar o andamento de uma liga — inclusive quem não joga e só quer ver o resultado. Isso é uma
+      característica central do app, então é importante deixar claro o que aparece ali:
+    </p>
+    <div class="data-table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Visível publicamente (sem login)</th>
+            <th>Nunca público — só você</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Seu nome</td>
+            <td>Telefone</td>
+          </tr>
+          <tr>
+            <td>Placares e resultados das suas partidas</td>
+            <td>Data de nascimento</td>
+          </tr>
+          <tr>
+            <td>Classificação no grupo e chaveamento</td>
+            <td>Mão dominante</td>
+          </tr>
+          <tr>
+            <td>Pontuação e posição no ranking da temporada</td>
+            <td>E-mail e senha</td>
+          </tr>
+          <tr>
+            <td>Foto de perfil</td>
+            <td>Token de notificação</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Dentro de uma mesma liga, os membros aprovados também enxergam essas mesmas informações uns dos outros
+      (afinal, é assim que se sabe quem está classificado ou quem vai jogar contra quem).
+    </p>
+  </section>
+
+  <section id="compartilhamento">
+    <h2><span class="num">06</span> Com quem compartilhamos</h2>
+    <p>Não vendemos nem alugamos seus dados. Compartilhamos o mínimo necessário com prestadores de serviço que fazem o app funcionar:</p>
+    <ul>
+      <li><strong>Supabase</strong> — banco de dados, autenticação e armazenamento de arquivos (fotos de perfil).</li>
+      <li><strong>Google</strong> — só se você optar por entrar com sua conta Google, pra autenticação.</li>
+      <li><strong>Expo e Firebase Cloud Messaging</strong> — pra entregar notificações push no seu aparelho.</li>
+    </ul>
+    <p>Cada um desses processa dados só na medida em que presta o serviço, seguindo suas próprias políticas de privacidade.</p>
+  </section>
+
+  <section id="retencao">
+    <h2><span class="num">07</span> Por quanto tempo guardamos</h2>
+    <p>
+      Guardamos seus dados enquanto sua conta estiver ativa. Histórico de partidas e resultados de ligas que
+      você participou pode continuar existindo mesmo depois — ele pertence ao histórico da liga, não só à sua
+      conta — mas seus dados pessoais (contato, foto, data de nascimento, mão dominante) são apagados quando
+      você solicita a exclusão da conta, conforme a seção 8.
+    </p>
+  </section>
+
+  <section id="seus-direitos">
+    <h2><span class="num">08</span> Seus direitos e como exercê-los</h2>
+    <p>Conforme a Lei Geral de Proteção de Dados (LGPD) e legislações equivalentes, você pode a qualquer momento:</p>
+    <ul>
+      <li><strong>Acessar</strong> os dados que temos sobre você.</li>
+      <li><strong>Corrigir</strong> dados incompletos ou desatualizados — nome, foto, telefone, data de nascimento e mão dominante são editáveis direto na aba Perfil do app.</li>
+      <li><strong>Excluir sua conta</strong> a qualquer momento, direto no app — aba Perfil → "Excluir minha conta".</li>
+      <li><strong>Solicitar uma cópia</strong> dos seus dados em formato legível.</li>
+      <li><strong>Revogar</strong> o consentimento dado (por exemplo, desativando notificações push nas configurações do aparelho).</li>
+    </ul>
+    <div class="callout">
+      <div class="callout-title" style="color: var(--accent);">Como funciona a exclusão de conta</div>
+      <p>
+        Ao excluir sua conta pela aba Perfil, seu nome, foto, telefone, data de nascimento e mão dominante são
+        removidos imediatamente, e a conta nunca mais consegue fazer login (nem por e-mail/senha, nem pelo
+        Google). Resultados de partidas que você já disputou continuam aparecendo no histórico das ligas — sem
+        o seu nome — porque fazem parte do resultado de outras pessoas também, e removê-los apagaria o
+        histórico delas. Organizador com liga ativa precisa apagar as próprias ligas antes de excluir a conta,
+        já que isso afetaria o histórico de quem mais jogou nelas.
+      </p>
+    </div>
+  </section>
+
+  <section id="seguranca">
+    <h2><span class="num">09</span> Segurança</h2>
+    <p>
+      Senhas são armazenadas com hash seguro — ninguém no BT Ligas, incluindo o organizador responsável,
+      consegue ver sua senha. O acesso aos dados dentro do app segue regras de permissão: um organizador só
+      administra as próprias ligas, e um jogador só edita os próprios dados. Apesar disso, nenhum sistema é
+      100% livre de risco, e trabalhamos continuamente pra manter essas proteções atualizadas.
+    </p>
+  </section>
+
+  <section id="criancas">
+    <h2><span class="num">10</span> Crianças e adolescentes</h2>
+    <p>
+      O BT Ligas não é direcionado especificamente a crianças menores de 13 anos, mas, por ser um app de
+      esporte recreativo, pode ser usado por adolescentes com supervisão de um responsável. Se você é pai, mãe
+      ou responsável legal e identificar que uma criança forneceu dados pessoais sem sua autorização, entre em
+      contato pela seção 12 pra solicitarmos a exclusão.
+    </p>
+  </section>
+
+  <section id="mudancas">
+    <h2><span class="num">11</span> Mudanças nesta política</h2>
+    <p>
+      Se esta política mudar de forma relevante, a data no topo da página é atualizada, e um aviso é exibido no
+      app na primeira vez que você abrir depois da mudança.
+    </p>
+  </section>
+
+  <section id="contato">
+    <h2><span class="num">12</span> Contato</h2>
+    <p>Dúvidas, solicitações de acesso ou exclusão de dados — fale direto com o responsável pelo BT Ligas:</p>
+    <div class="contact-card">
+      <div>
+        <div class="contact-label">E-mail</div>
+        <a class="contact-email" href="mailto:geanmi14@gmail.com">geanmi14@gmail.com</a>
+      </div>
+      <span class="pill">resposta em até 5 dias úteis</span>
+    </div>
+  </section>
+
+  <footer>
+    <span>BT Ligas — Política de Privacidade</span>
+    <span class="mono">v1.0 · 16 jul 2026</span>
+  </footer>
+
+</div>
